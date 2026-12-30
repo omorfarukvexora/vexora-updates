@@ -1,0 +1,21 @@
+#EXTM3U
+# VEXORA TV channels - owner playlist.
+# Add a channel with two lines like this (remove the leading # to activate):
+# #EXTINF:-1 group-title="Bangladesh",Channel Name
+# https://example.com/stream.m3u8
+# group-title decides the folder: Bangladesh, Pakistan, India, Australia,
+# England, Saudi Arabia, Germany, or anything else (goes to Extra).
+#EXTINF:-1 group-title="Extra",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 group-title="Extra",Al Jazeera English
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 group-title="Extra",NHK World
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 group-title="Extra",ABC News Live
+https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
+#EXTINF:-1 group-title="Extra",CGTN
+https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
+#EXTINF:-1 group-title="Extra",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 group-title="Extra",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
